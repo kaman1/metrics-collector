@@ -15,7 +15,7 @@
     "cloudant": "^1.0.0",
     "errorhandler": "~1.3.6",
     "express": "^4.10.6",
-    "lodash": "~3.9.3",
+    "lodash": "~4.18.1",
     "when": "~3.7.3"
   },
   "devDependencies": {
